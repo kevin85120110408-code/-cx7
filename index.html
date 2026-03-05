@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>系统优化专家 Pro</title>
+    <script type="text/javascript" src="/eel.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="white"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h2>系统优化<span>专家</span></h2>
+            </div>
+
+            <div class="nav-group-label">主要功能</div>
+            <ul class="nav-links">
+                <li class="active" data-target="dashboard">
+                    <svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                    控制面板
+                </li>
+                <li data-target="cleanup">
+                    <svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    垃圾清理
+                </li>
+                <li data-target="gaming">
+                    <svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    电竞加速
+                </li>
+                <li data-target="network">
+                    <svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    网络优化
+                </li>
+            </ul>
+
+            <div class="nav-group-label">系统管理</div>
+            <ul class="nav-links">
+                <li data-target="disk"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" />
+                        <line x1="12" y1="3" x2="12" y2="9" stroke="currentColor" stroke-width="2" />
+                    </svg>磁盘管理</li>
+                <li data-target="processes"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>进程管理</li>
+                <li data-target="startup"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M12 2v4M12 18v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>启动项</li>
+                <li data-target="services"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" />
+                        <path d="M19.07 4.93A10 10 0 004.93 19.07M4.93 4.93A10 10 0 0019.07 19.07" stroke="currentColor"
+                            stroke-width="1.5" />
+                    </svg>服务优化</li>
+                <li data-target="repair"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>系统修复</li>
+                <li data-target="sysinfo"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                        <line x1="12" y1="8" x2="12" y2="12" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="12" y1="16" x2="12.01" y2="16" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                    </svg>系统信息</li>
+            </ul>
+
+            <div class="nav-group-label">高级工具</div>
+            <ul class="nav-links">
+                <li data-target="score"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>系统评分</li>
+                <li data-target="oneclick"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>一键全局优化</li>
+                <li data-target="registry"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path d="M4 6h16M4 10h16M4 14h12M4 18h8" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                    </svg>注册表清理</li>
+                <li data-target="power"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path d="M18.36 6.64a9 9 0 11-12.73 0M12 2v10" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>电源计划</li>
+                <li data-target="tasks"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>计划任务</li>
+                <li data-target="netdiag"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                        <path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" stroke="currentColor"
+                            stroke-width="2" />
+                    </svg>网络诊断</li>
+                <li data-target="events"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <line x1="12" y1="9" x2="12" y2="13" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                    </svg>事件日志</li>
+                <li data-target="debloat"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>预装卸载</li>
+                <li data-target="tweaks"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>系统调优</li>
+                <li data-target="dnsswitch"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path
+                            d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>DNS 切换器</li>
+                <li data-target="diskhealth"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M7 13l3 3 7-7" stroke="#22c55e" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>磁盘健康</li>
+                <li data-target="screentools"><svg viewBox="0 0 24 24" fill="none" class="nav-icon">
+                        <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" />
+                        <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>屏幕工具</li>
+                <li data-target="geek"><svg viewBox="0 0 24 24" fill="none" class="nav-icon"
+                        style="color:var(--yellow)">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>极客专属</li>
+                <li data-target="enterprise"><svg viewBox="0 0 24 24" fill="none" class="nav-icon"
+                        style="color:#ef4444">
+                        <path
+                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>企业级防护</li>
+                <li data-target="ultracore"><svg viewBox="0 0 24 24" fill="none" class="nav-icon" style="color:#a855f7">
+                        <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>终极核芯调优</li>
+                <li data-target="ghost"><svg viewBox="0 0 24 24" fill="none" class="nav-icon" style="color:#64748b">
+                        <path
+                            d="M12 2a9 9 0 00-9 9c0 4.97 4 9 9 9s9-4.03 9-9a9 9 0 00-9-9zm0 4a5 5 0 015 5 5 5 0 01-10 0 5 5 0 015-5z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>幽灵防卫简本</li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="status-row">
+                    <span class="status-dot" id="status-dot"></span>
+                    <span id="connection-status">正在连接...</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content">
+            <header class="top-bar">
+                <h1 id="page-title">控制面板</h1>
+                <div class="top-bar-right">
+                    <span class="admin-badge" id="admin-badge">检测权限中...</span>
+                    <div class="system-time" id="sys-time">00:00</div>
+                </div>
+            </header>
+
+            <!-- ─── Dashboard ─── -->
+            <section id="dashboard" class="view-section active">
+                <div class="cards-grid">
+                    <div class="glass-card stat-card">
+                        <div class="stat-header">
+                            <h3>物理内存</h3>
+                            <span class="badge info" id="ram-badge">--</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" id="ram-progress" style="width:0"></div>
+                        </div>
+                        <p class="stat-value text-sm mt-2" id="ram-text">读取中...</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <div class="stat-header">
+                            <h3>CPU 占用</h3>
+                            <span class="badge info" id="cpu-badge">--</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar cpu-bar" id="cpu-progress" style="width:0"></div>
+                        </div>
+                        <p class="stat-value text-sm mt-2" id="cpu-text">读取中...</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <div class="stat-header">
+                            <h3>磁盘占用</h3>
+                            <span class="badge info" id="disk-badge">--</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar disk-bar" id="disk-progress" style="width:0"></div>
+                        </div>
+                        <p class="stat-value text-sm mt-2" id="disk-text">读取中...</p>
+                    </div>
+                </div>
+
+                <div class="glass-card shortcut-panel mt-3">
+                    <p class="panel-title">快捷操作</p>
+                    <div class="shortcut-grid">
+                        <button class="shortcut-btn" onclick="quickAction('clean')">
+                            <svg viewBox="0 0 24 24" fill="none" class="shortcut-icon">
+                                <path
+                                    d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7M4 7h16M10 11v6M14 11v6"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            一键清理
+                        </button>
+                        <button class="shortcut-btn" onclick="quickAction('ram')">
+                            <svg viewBox="0 0 24 24" fill="none" class="shortcut-icon">
+                                <rect x="2" y="8" width="20" height="8" rx="2" stroke="currentColor" stroke-width="2" />
+                                <path d="M6 8V6M10 8V6M14 8V6M18 8V6M6 16v2M10 16v2M14 16v2M18 16v2"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                            释放内存
+                        </button>
+                        <button class="shortcut-btn" onclick="quickAction('dns')">
+                            <svg viewBox="0 0 24 24" fill="none" class="shortcut-icon">
+                                <path
+                                    d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            刷新 DNS
+                        </button>
+                        <button class="shortcut-btn" id="quick-gaming-btn" onclick="quickAction('gaming')">
+                            <svg viewBox="0 0 24 24" fill="none" class="shortcut-icon">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                            </svg>
+                            电竞模式
+                        </button>
+                        <button class="shortcut-btn" onclick="quickAction('restore')">
+                            <svg viewBox="0 0 24 24" fill="none" class="shortcut-icon">
+                                <path d="M3 12a9 9 0 109-9M3 3v6h6" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            创建还原点
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Cleanup ─── -->
+            <section id="cleanup" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>深度系统垃圾清理</h2>
+                        <p>安全移除临时文件、Windows 升级残留与预读缓存，释放磁盘空间，提升系统响应速度。</p>
+                    </div>
+                    <div class="task-list mb-4">
+                        <div class="task-item">
+                            <div class="task-info">
+                                <h4>用户临时文件</h4>
+                                <p>%USERPROFILE%\AppData\Local\Temp</p>
+                            </div><span class="badge warning">待清理</span>
+                        </div>
+                        <div class="task-item">
+                            <div class="task-info">
+                                <h4>系统临时文件</h4>
+                                <p>C:\Windows\Temp</p>
+                            </div><span class="badge warning">待清理</span>
+                        </div>
+                        <div class="task-item">
+                            <div class="task-info">
+                                <h4>内核预读缓存 (Prefetch)</h4>
+                                <p>C:\Windows\Prefetch</p>
+                            </div><span class="badge warning">待清理</span>
+                        </div>
+                        <div class="task-item">
+                            <div class="task-info">
+                                <h4>Windows 更新下载包</h4>
+                                <p>C:\Windows\SoftwareDistribution\Download</p>
+                            </div><span class="badge warning">待清理</span>
+                        </div>
+                        <div class="task-item">
+                            <div class="task-info">
+                                <h4>浏览器缓存 (Chrome/Edge/Firefox)</h4>
+                                <p>自动检测已安装浏览器的缓存目录</p>
+                            </div><span class="badge warning">待清理</span>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:10px">
+                        <button id="btn-clean-temp" class="action-btn primary large" style="flex:1">执行深度清理</button>
+                        <button id="btn-clean-browser" class="action-btn outline" style="flex:1">清理浏览器缓存</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Gaming Mode ─── -->
+            <section id="gaming" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>极限电竞加速</h2>
+                            <p>一键切换系统底层性能参数，为游戏榨干每一帧。</p>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="toggle-gaming-mode">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="features-grid mb-4">
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg></div>
+                            <h4>卓越性能电源</h4>
+                            <p>强制切入高性能电源策略，解除 CPU 限频。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" />
+                                    <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                </svg></div>
+                            <h4>关闭视觉特效</h4>
+                            <p>禁用系统动画与阴影，性能全让渡给游戏。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                    <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg></div>
+                            <h4>禁用 Game Bar</h4>
+                            <p>彻底关闭 Xbox 后台录制，消除帧率微卡。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <polyline points="22 4 12 14.01 9 11.01" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg></div>
+                            <h4>前台进程优先</h4>
+                            <p>提升 Win32PrioritySeparation，优化调度比。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M18.36 6.64a9 9 0 11-12.73 0M12 2v10" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg></div>
+                            <h4>禁用 Cortana</h4>
+                            <p>关闭 Cortana 后台搜索，释放系统资源。</p>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <div>
+                        <h3 style="font-size:14px;margin-bottom:6px;">进程级内存释放</h3>
+                        <p class="text-muted mb-3" style="font-size:12px;">强制释放所有后台进程工作集，瞬间腾出物理内存。</p>
+                        <button id="btn-optimize-ram" class="action-btn outline">立即强制释放内存</button>
+                    </div>
+                    <div class="divider"></div>
+                    <div>
+                        <h3 style="font-size:14px;margin-bottom:6px">休眠模式管理</h3>
+                        <p class="text-muted mb-3" style="font-size:12px">休眠功能会在 C: 盘创建
+                            <code>hiberfil.sys</code>，占用相当于内存大小的磁盘空间。如不需要快速启动（快劯），可安全禁用以释放空间。
+                        </p>
+                        <div class="flex-between">
+                            <div id="hibernate-info" style="font-size:12px;color:var(--text-sub)"></div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-hib-off" class="action-btn secondary sm">禁用休眠</button>
+                                <button id="btn-hib-on" class="action-btn outline sm">启用休眠</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <div>
+                        <h3 style="font-size:14px;margin-bottom:6px">虚拟内存 (Pagefile)</h3>
+                        <div id="pagefile-info" style="font-size:12px;color:var(--text-sub);margin-bottom:10px">读取中...
+                        </div>
+                        <button id="btn-optimize-pagefile" class="action-btn outline">设为系统自动管理</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Network ─── -->
+            <section id="network" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>网络延迟优化</h2>
+                        <p>修复掉线、高 Ping、网络异常等常见问题。</p>
+                    </div>
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>清除 DNS 解析缓存</h4>
+                                <p>刷新过时的域名记录，解决寻址失败或连接超时问题。</p>
+                            </div>
+                            <button id="btn-flush-dns" class="action-btn secondary">刷新 DNS</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>深度重置 Winsock 及 IP</h4>
+                                <p>恢复受损的 TCP/IP 协议栈，释放并重新获取 IP 地址。完成后网络短暂中断几秒。</p>
+                            </div>
+                            <button id="btn-reset-winsock" class="action-btn secondary">深度重置</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>优化 TCP 低延迟参数</h4>
+                                <p>禁用 Nagle 算法，启用低延迟 ACK，降低游戏和实时通信数据包延迟。</p>
+                            </div>
+                            <button id="btn-tcp-optimize" class="action-btn secondary">优化 TCP</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Disk ─── -->
+            <section id="disk" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>磁盘管理</h2>
+                            <p>查看各驱动器空间占用与磁盘健康状态。</p>
+                        </div>
+                        <button id="btn-refresh-disk" class="action-btn secondary">刷新</button>
+                    </div>
+                    <div id="disk-list" class="disk-list">
+                        <div class="loading-placeholder">正在读取磁盘信息...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Processes ─── -->
+            <section id="processes" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>进程管理</h2>
+                            <p>查看并终止高占用的后台进程（按内存排序）。</p>
+                        </div>
+                        <button id="btn-refresh-proc" class="action-btn secondary">刷新</button>
+                    </div>
+                    <div class="proc-table-wrap">
+                        <table class="proc-table">
+                            <thead>
+                                <tr>
+                                    <th>进程名称</th>
+                                    <th>PID</th>
+                                    <th>CPU %</th>
+                                    <th>内存 (MB)</th>
+                                    <th>操作</th>
+                                </tr>
+                            </thead>
+                            <tbody id="proc-tbody">
+                                <tr>
+                                    <td colspan="5" class="loading-placeholder">正在读取进程列表...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Startup ─── -->
+            <section id="startup" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>启动项管理</h2>
+                            <p>禁用不必要的开机自启程序，加快开机速度。</p>
+                        </div>
+                        <button id="btn-refresh-startup" class="action-btn secondary">刷新</button>
+                    </div>
+                    <div id="startup-list" class="task-list">
+                        <div class="loading-placeholder">正在读取启动项...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Services ─── -->
+            <section id="services" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>系统服务优化</h2>
+                        <p>停止消耗资源但对日常使用无实际影响的 Windows 后台服务。</p>
+                    </div>
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>SysMain (SuperFetch)</h4>
+                                <p>预读取服务，对 SSD 用户无意义但持续占用内存和磁盘 IO。</p>
+                            </div><button class="action-btn secondary"
+                                onclick="manageService('SysMain','stop')">停止并禁用</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Windows Search 索引</h4>
+                                <p>后台持续扫描磁盘文件，造成磁盘占用高和卡顿。</p>
+                            </div><button class="action-btn secondary"
+                                onclick="manageService('WSearch','stop')">停止并禁用</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Windows 自动更新 (wuauserv)</h4>
+                                <p>在后台占用带宽和 CPU 下载更新，在游戏时尤为明显。</p>
+                            </div><button class="action-btn secondary"
+                                onclick="manageService('wuauserv','stop')">临时停止</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>DiagTrack (遥测数据收集)</h4>
+                                <p>持续上传系统诊断信息给微软，消耗网络和 CPU 资源。</p>
+                            </div><button class="action-btn secondary"
+                                onclick="manageService('DiagTrack','stop')">停止并禁用</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Print Spooler (打印机后台)</h4>
+                                <p>如果您不使用打印机，此服务完全不必要，常年空转浪费资源。</p>
+                            </div><button class="action-btn secondary"
+                                onclick="manageService('Spooler','stop')">停止并禁用</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── System Repair ─── -->
+            <section id="repair" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>系统修复与维护</h2>
+                        <p>修复 Windows 系统文件损坏、磁盘错误，或在修改系统前创建安全的还原点。</p>
+                    </div>
+                    <div class="action-list mb-4">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>SFC 系统文件检查</h4>
+                                <p>扫描并自动修复受损的 Windows 系统文件，解决蓝屏、功能异常等问题。（约 5-10 分钟）</p>
+                            </div>
+                            <button id="btn-sfc" class="action-btn secondary">运行 SFC</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>DISM 组件存储修复</h4>
+                                <p>修复 Windows 映像和组件存储，是 SFC 无法修复时的更深层方案。需要联网。（约 10-20 分钟）</p>
+                            </div>
+                            <button id="btn-dism" class="action-btn secondary">运行 DISM</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>磁盘错误检查 (chkdsk C:)</h4>
+                                <p>扫描 C 盘文件系统错误和坏扇区，如发现问题可能需要重启后修复。</p>
+                            </div>
+                            <button id="btn-chkdsk" class="action-btn secondary">检查磁盘</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>创建系统还原点</h4>
+                                <p>在进行大量系统优化前，先创建一个还原点作为安全备份，随时可回滚。</p>
+                            </div>
+                            <button id="btn-restore-point" class="action-btn secondary">创建还原点</button>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 style="font-size:13px;font-weight:600;margin-bottom:8px;color:var(--text-sub);">修复输出日志</h3>
+                        <div id="repair-log" class="repair-log">等待操作...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── System Info ─── -->
+            <section id="sysinfo" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>系统信息</h2>
+                        <p>当前硬件配置与运行环境概览。</p>
+                    </div>
+                    <div id="sysinfo-content" class="sysinfo-grid">
+                        <div class="sysinfo-item"><span class="sysinfo-label">操作系统</span><span class="sysinfo-value"
+                                id="si-os">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">处理器 (CPU)</span><span
+                                class="sysinfo-value" id="si-cpu">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">显卡 (GPU)</span><span class="sysinfo-value"
+                                id="si-gpu">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">物理内存</span><span class="sysinfo-value"
+                                id="si-ram">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">磁盘使用情况</span><span class="sysinfo-value"
+                                id="si-disk">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">计算机名</span><span class="sysinfo-value"
+                                id="si-host">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">用户名</span><span class="sysinfo-value"
+                                id="si-user">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">系统架构</span><span class="sysinfo-value"
+                                id="si-arch">读取中...</span></div>
+                        <div class="sysinfo-item"><span class="sysinfo-label">管理员权限</span><span class="sysinfo-value"
+                                id="si-admin">读取中...</span></div>
+                    </div>
+                </div>
+            </section>
+            <!-- ─── System Score ─── -->
+            <section id="score" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>系统健康评分</h2>
+                            <p>基于内存、CPU、磁盘、垃圾文件和启动项等真实数据实时计算系统状态。</p>
+                        </div>
+                        <button id="btn-calc-score" class="action-btn primary">立即检测</button>
+                    </div>
+                    <div id="score-result" class="score-panel">
+                        <div class="loading-placeholder">点击「立即检测」开始评估</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── One-Click Optimizer ─── -->
+            <section id="oneclick" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>一键全局优化</h2>
+                        <p>按顺序执行：垃圾文件清理 → 内存整理 → DNS 刷新 → TCP 低延迟优化，一键完成所有常规无损优化。</p>
+                    </div>
+                    <div class="features-grid mb-4">
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7M4 7h16"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                </svg></div>
+                            <h4>清理垃圾文件</h4>
+                            <p>自动清扫四处临时目录。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="8" width="20" height="8" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                    <path d="M6 8V6M10 8V6M14 8V6M18 8V6" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg></div>
+                            <h4>释放物理内存</h4>
+                            <p>强制清空进程工作集。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                </svg></div>
+                            <h4>刷新 DNS 缓存</h4>
+                            <p>清除过时域名解析记录。</p>
+                        </div>
+                        <div class="feature-box">
+                            <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"
+                                        stroke="currentColor" stroke-width="2" />
+                                </svg></div>
+                            <h4>TCP 低延迟优化</h4>
+                            <p>关闭 Nagle 算法降低 Ping。</p>
+                        </div>
+                    </div>
+                    <button id="btn-oneclick" class="action-btn primary large w-full">开始一键优化</button>
+                    <div class="progress-bar-container mt-3" id="oneclick-progress-wrap" style="display:none">
+                        <div class="progress-bar" id="oneclick-progress-bar" style="width:0"></div>
+                    </div>
+                    <p id="oneclick-status" class="text-muted mt-2" style="font-size:13px;"></p>
+                </div>
+            </section>
+
+            <!-- ─── Registry Cleanup ─── -->
+            <section id="registry" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>注册表残留清理</h2>
+                            <p>扫描已卸载软件遗留的注册表孤立项，安全删除以减少注册表碎片。</p>
+                        </div>
+                        <button id="btn-scan-reg" class="action-btn primary">扫描</button>
+                    </div>
+                    <div id="reg-list" class="task-list">
+                        <div class="loading-placeholder">点击「扫描」开始检测注册表残留项</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Power Plan ─── -->
+            <section id="power" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>电源计划管理</h2>
+                        <p>切换 Windows 电源策略，直接影响 CPU 频率调度与整体性能表现。</p>
+                    </div>
+                    <div id="power-list" class="action-list mb-4">
+                        <div class="loading-placeholder">正在读取电源计划...</div>
+                    </div>
+                    <div class="action-row">
+                        <div class="action-text">
+                            <h4>解锁卓越性能计划</h4>
+                            <p>Windows 隐藏的顶级性能方案（仅高端台式机建议启用，笔记本慎用）。</p>
+                        </div>
+                        <button id="btn-ultimate" class="action-btn outline">解锁并激活</button>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="section-header" style="margin-bottom:12px">
+                        <h2 style="font-size:15px">GPU 硬件加速调度</h2>
+                        <p>DirectX 12 Ultimate 特性，让 GPU 接管内存管理，降低 CPU 开销（需要 Windows 10 2004+ 及兼容驱动）。</p>
+                    </div>
+                    <div class="flex-between">
+                        <span style="font-size:13px;font-weight:500">启用 GPU 硬件调度</span>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="toggle-gpu-sched">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+            <!-- ─── Scheduled Tasks ─── -->
+            <section id="tasks" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>计划任务管理</h2>
+                            <p>查看并禁用非系统的后台自动任务，减少后台唇醒和 CPU 占用。</p>
+                        </div>
+                        <button id="btn-load-tasks" class="action-btn primary">刷新</button>
+                    </div>
+                    <div id="tasks-list" class="task-list">
+                        <div class="loading-placeholder">点击「刷新」加载计划任务</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Network Diagnostics ─── -->
+            <section id="netdiag" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>网络延迟诊断</h2>
+                            <p>将探测多个主流 DNS 服务器和常用网站的往返延迟（ping），帮助识别网络瓶颈。</p>
+                        </div>
+                        <button id="btn-run-ping" class="action-btn primary">开始测试</button>
+                    </div>
+                    <div id="ping-results" class="action-list">
+                        <div class="loading-placeholder">点击「开始测试」执行 Ping 检测</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Windows Event Log ─── -->
+            <section id="events" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>Windows 事件日志</h2>
+                            <p>查看近期系统错误与警告事件，快速定位驱动崩溃、技能喘出等系统问题根源。</p>
+                        </div>
+                        <button id="btn-load-events" class="action-btn primary">加载日志</button>
+                    </div>
+                    <div class="proc-table-wrap">
+                        <table class="proc-table">
+                            <thead>
+                                <tr>
+                                    <th>时间</th>
+                                    <th>类型</th>
+                                    <th>来源</th>
+                                    <th>事件说明</th>
+                                </tr>
+                            </thead>
+                            <tbody id="events-tbody">
+                                <tr>
+                                    <td colspan="4" class="loading-placeholder">点击「加载日志」开始</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Phase 5: UWP Debloat ─── -->
+            <section id="debloat" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>Windows 预装应用卸载</h2>
+                            <p>安全卸载 Windows 10/11 系统自带的非核心 UWP 应用，极简系统，释放空间。</p>
+                        </div>
+                        <button id="btn-load-uwp" class="action-btn primary">刷新列表</button>
+                    </div>
+                    <div id="uwp-list" class="task-list">
+                        <div class="loading-placeholder">点击「刷新列表」以枚举所有预装应用</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Phase 5: Deep Tweaks ─── -->
+            <section id="tweaks" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>深度系统调优</h2>
+                        <p>一键强化隐私保护、调优资源管理器体验及接管 Windows 更新，大幅削减常驻系统负担和网络遥测。</p>
+                    </div>
+
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>极限隐私与遥测断绝</h4>
+                                <p>禁用微软诊断追踪 (DiagTrack)、个性化广告 ID 及客户体验改进计划 (CEIP) 计划任务，防止后台偷跑资源传数据。</p>
+                            </div>
+                            <button id="btn-tweak-privacy" class="action-btn primary sm"
+                                style="width:120px">执行隐私净空</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>资源管理器体验优化</h4>
+                                <p>净化资源管理器：拦截云同步广告，默认打开“此电脑”取代“主页”，解除新建快捷方式带有“ - 快捷方式”尾巴的魔咒。</p>
+                            </div>
+                            <button id="btn-tweak-explorer" class="action-btn outline sm"
+                                style="width:120px">执行体验优化</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Windows 更新深度静默管家</h4>
+                                <p>彻底接管 wuauserv (Windows Update) 和 UsoSvc (更新协调器) 服务。解决普通方式无法停止更新的痛点。</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-update-disable" class="action-btn secondary sm">彻底禁用更新</button>
+                                <button id="btn-update-enable" class="action-btn outline sm">恢复常规更新</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Phase 6: DNS Switcher ─── -->
+            <section id="dnsswitch" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>DNS 战略切换器</h2>
+                        <p>一键将所有网络适配器切换到7种预设 DNS 方案，自动刷新解析缓存。适合游戏对战、上网速度、開发调试等不同场景。</p>
+                    </div>
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>国内 114 DNS</h4>
+                                <p>114.114.114.114 / 114.114.115.115 — 最稳定的居民网环境 DNS，解析快、延迟低。</p>
+                            </div>
+                            <button class="action-btn secondary sm" onclick="doSwitchDns('china')">切换</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>阿里云 AliDNS</h4>
+                                <p>223.5.5.5 / 223.6.6.6 — 阿里巴巴全国节点，对阿里云生态系统内应用解析最优。</p>
+                            </div>
+                            <button class="action-btn secondary sm" onclick="doSwitchDns('aliyun')">切换</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Google DNS</h4>
+                                <p>8.8.8.8 / 8.8.4.4 — Google 全球网络，速度极快，适合开发、翼墙辅助。</p>
+                            </div>
+                            <button class="action-btn secondary sm" onclick="doSwitchDns('google')">切换</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Cloudflare DNS</h4>
+                                <p>1.1.1.1 / 1.0.0.1 — 全球最快 DNS之一，有隐私保护功能。</p>
+                            </div>
+                            <button class="action-btn secondary sm" onclick="doSwitchDns('cloudflare')">切换</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>恢复 DHCP 自动 DNS</h4>
+                                <p>恢复到运营商提供的自动 DNS，适合切换回默认状态。</p>
+                            </div>
+                            <button class="action-btn outline sm" onclick="doSwitchDns('auto')">自动获取</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>自定义 DNS</h4>
+                                <p>手动输入主备 DNS</p>
+                            </div>
+                            <div style="display:flex;gap:6px">
+                                <input id="custom-dns-p" placeholder="主 DNS"
+                                    style="width:120px;background:var(--bg-card);border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--text-main);font-size:12px">
+                                <input id="custom-dns-s" placeholder="备用 DNS"
+                                    style="width:120px;background:var(--bg-card);border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--text-main);font-size:12px">
+                                <button class="action-btn primary sm" onclick="doSwitchDnsCustom()">应用</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Phase 6: Disk SMART Health ─── -->
+            <section id="diskhealth" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="flex-between mb-4">
+                        <div class="section-header" style="margin-bottom:0">
+                            <h2>磁盘 S.M.A.R.T. 健康检测</h2>
+                            <p>读取每个物理磁盘的型号、固件、容量及 SMART 健康状态，及早发现潜在居中雓患。</p>
+                        </div>
+                        <button id="btn-load-smart" class="action-btn primary">刷新检测</button>
+                    </div>
+                    <div id="smart-list" class="task-list">
+                        <div class="loading-placeholder">点击「刷新检测」读取所有物理磁盘健康信息</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── Phase 6: Screen & Timer Tools ─── -->
+            <section id="screentools" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>屏幕、计时器与报告工具</h2>
+                        <p>专为长时间游戏、直播、前沰场景打造的一站式深度工具集。</p>
+                    </div>
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>禁用屏保 / 锁屏模式（每室游戏模式）</h4>
+                                <p>屏蔻屏幕保护程序、Windows 锁屏界面及显示器超时自关，防止游戏中突然弹出屏保破局。</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-screen-disable" class="action-btn secondary sm">禁用锁屏</button>
+                                <button id="btn-screen-enable" class="action-btn outline sm">恢复锁屏</button>
+                            </div>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>系统计时器精度提升至 0.5ms（游戏级）</h4>
+                                <p>调用 Windows NT 分层 API 将内核计时器分辨率提升八倍，功耗比控到 0.5ms，显著降低输入延迟与帧时间隧。</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-timer-boost" class="action-btn primary sm">开启高精度「0.5ms」</button>
+                                <button id="btn-timer-restore" class="action-btn outline sm">恢复默认</button>
+                            </div>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>导出完整系统诊断报告至桑面</h4>
+                                <p>自动收集 CPU、内存、磁盘、网络接口及Top10进程数据，生成可读性极强的 .txt 报告文件存至桓面。</p>
+                            </div>
+                            <button id="btn-export-report" class="action-btn outline sm">导出诊断报告</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>批量进程名关键词强制终止</h4>
+                                <p>输入进程名关键词，系统将批量终止所有包含该关键词的进程，适合一键清除广告软件、推送活动守护、第三方工具等。</p>
+                            </div>
+                            <div style="display:flex;gap:6px">
+                                <input id="kill-name-input" placeholder="进程关键词 (eg: ads, updater)"
+                                    style="flex:1;background:var(--bg-card);border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--text-main);font-size:12px">
+                                <button class="action-btn secondary sm" onclick="doKillByName()">批量终止</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ─── Phase 7: Geek Exclusive ─── -->
+            <section id="geek" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>极客专属 (Hardcore)</h2>
+                        <p>警告：此核心区域包含直接修改 Windows 底层行为的高级特性，请确保您清楚每项操作的含义！</p>
+                    </div>
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>恢复 Win11 经典右键菜单</h4>
+                                <p>消除繁琐的“显示更多选项”叠层菜单，一键恢复 Windows 10 操作逻辑的完整右键菜单。（将重启资源管理器）</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-context-classic" class="action-btn secondary sm">启用经典菜单</button>
+                                <button id="btn-context-modern" class="action-btn outline sm">恢复现代菜单</button>
+                            </div>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>FPS 鼠标原生输入 (去加速)</h4>
+                                <p>强制关闭 Windows 鼠标指针加速，实现 1:1 绝对映射，显著提升 FPS 游戏的肌肉记忆下位稳定性。（部分需重启生效）</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-mouse-raw" class="action-btn primary sm">启用原生输入</button>
+                                <button id="btn-mouse-default" class="action-btn outline sm">恢复默认</button>
+                            </div>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>创建“上帝模式”控制台</h4>
+                                <p>桌面直接生成收纳了数百项隐藏系统设置的万能控制面板文件夹，轻松掌控全局。</p>
+                            </div>
+                            <button id="btn-god-mode" class="action-btn secondary sm">生成上帝模式</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Hosts 断网级遥测拦截</h4>
+                                <p>从底层 Hosts 将微软常见的隐私数据收集及遥测域名解析至 0.0.0.0，物理级阻止偷跑流量。</p>
+                            </div>
+                            <button id="btn-shield-hosts" class="action-btn secondary sm">拦截遥测收集</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>TCP/IP 极速并发调整 (Auto-Tuning)</h4>
+                                <p>强制将网口 TCP 全局自动调谐设为实验级 (experimental)，压榨千兆光纤的多线程极限带宽。</p>
+                            </div>
+                            <button id="btn-tcp-autotuning" class="action-btn primary sm">极限吞吐重置</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ─── Phase 8: Enterprise Guard ─── -->
+            <section id="enterprise" class="view-section">
+                <div class="glass-card full-card">
+                    <div class="section-header">
+                        <h2>企业级防护 (Enterprise Guard)</h2>
+                        <p>严格的系统级环境控制机制，实现物理层的应用断网、后台节流与病毒封锁。</p>
+                    </div>
+                    <div class="action-list">
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>全局防火墙应用拦截</h4>
+                                <p>将指定的 `.exe` 放入 Defender 高级防火墙黑名单，永久阻断其一切上传/下载行为（防止私自更新或弹窗）。</p>
+                            </div>
+                            <button id="btn-firewall-block" class="action-btn primary sm">选择程序断网</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>全局后台 EcoQoS 强制降频</h4>
+                                <p>强制为所有非激活驻留程序附加效率模式，极限拔高前台游戏/专业软件的 CPU 独占率并控制整机功耗。</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-ecoqos-on" class="action-btn secondary sm">全局开启降频</button>
+                                <button id="btn-ecoqos-off" class="action-btn outline sm">恢复默认调度</button>
+                            </div>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>DiagTrack 核心遥测强力粉碎</h4>
+                                <p>停止并尝试在服务注册表层面上彻底销毁 Windows 核心数据追踪服务，物理级净化系统。</p>
+                            </div>
+                            <button id="btn-kill-diagtrack" class="action-btn danger sm">终结核心遥测</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>WMI 核心存储库深度重建</h4>
+                                <p>当遇到系统管理信息报错、部分自动服务崩溃时使用。深度修复并重建 Windows 基层结构。</p>
+                            </div>
+                            <button id="btn-rebuild-wmi" class="action-btn danger sm">重建重置 WMI</button>
+                        </div>
+                        <div class="action-row">
+                            <div class="action-text">
+                                <h4>Windows 脚本宿主封锁 (防勒索)</h4>
+                                <p>禁用 VBScript 和 JScript (.vbs/.js) 的本地执行权限，阻挡 U 盘宏病毒和常见脚本挂马威胁。</p>
+                            </div>
+                            <div style="display:flex;gap:8px">
+                                <button id="btn-wsh-disable" class="action-btn secondary sm">免疫封锁脚本</button>
+                                <button id="btn-wsh-enable" class="action-btn outline sm">恢复允许执行</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- ─── Phase 9: Ultra-Core Tuning ─── -->
+                <section id="ultracore" class="view-section">
+                    <div class="glass-card full-card">
+                        <div class="section-header">
+                            <h2>终极核芯调优 (Ultra-Core Tuning)</h2>
+                            <p>触及系统最底层的硬件级自愈和极限调度策略。</p>
+                        </div>
+                        <div class="action-list">
+                            <div class="action-row">
+                                <div class="action-text">
+                                    <h4>SFC & DISM 深度内核自愈</h4>
+                                    <p>自动连贯执行底层镜像扫描与系统受损文件校验，从微软官方服务器极速还原报错的操作系统核心文件。</p>
+                                </div>
+                                <button id="btn-deep-repair" class="action-btn danger sm">一键深度重构</button>
+                            </div>
+                            <div class="action-row">
+                                <div class="action-text">
+                                    <h4>GPU HAGS 硬件加速调度</h4>
+                                    <p>强改底层机制解封显卡封印，把显存分配工作彻底交给显卡核心本身，显著降低 3A 大作的 Input Lag 延迟和卡顿。</p>
+                                </div>
+                                <div style="display:flex;gap:8px">
+                                    <button id="btn-hags-on" class="action-btn secondary sm">开启 HAGS</button>
+                                    <button id="btn-hags-off" class="action-btn outline sm">关闭</button>
+                                </div>
+                            </div>
+                            <div class="action-row">
+                                <div class="action-text">
+                                    <h4>极限网络: 物理网卡中断缓解 (禁用)</h4>
+                                    <p>用微弱的 CPU 占用换取「绝对最低的 Ping 值」。强制禁用网卡的中断缓解封装，每一个网络封包都会被 CPU 瞬间接管计算。</p>
+                                </div>
+                                <div style="display:flex;gap:8px">
+                                    <button id="btn-nic-int-disable" class="action-btn secondary sm">电竞禁用</button>
+                                    <button id="btn-nic-int-enable" class="action-btn outline sm">恢复默认</button>
+                                </div>
+                            </div>
+                            <div class="action-row">
+                                <div class="action-text">
+                                    <h4>大内存专精: 内存压缩阀门</h4>
+                                    <p>在拥有 32GB+ 超大内存的电竞主机上，可以关闭 Windows 内存压缩，防止游戏过程中因解压数据导致的 CPU 突发高负载和微卡顿现象。</p>
+                                </div>
+                                <div style="display:flex;gap:8px">
+                                    <button id="btn-mem-comp-disable" class="action-btn secondary sm">关闭内存压缩</button>
+                                    <button id="btn-mem-comp-enable" class="action-btn outline sm">恢复压缩</button>
+                                </div>
+                            </div>
+                            <div class="action-row">
+                                <div class="action-text">
+                                    <h4>纯血性能: CPU 核心休眠解密</h4>
+                                    <p>将强行拉起电源计划中隐藏的最深层"Core Parking Minimum Cores"菜单设置。解封后可在控制面板强制所有核心拉满 100% 不休眠。</p>
+                                </div>
+                                <button id="btn-core-parking" class="action-btn primary sm">解冻核心选项</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ─── Phase 10: Ghost Protocol ─── -->
+                    <section id="ghost" class="view-section">
+                        <div class="glass-card full-card">
+                            <div class="section-header">
+                                <h2>幽灵防卫与极限精简 (Ghost Hardening)</h2>
+                                <p>彻底抹除系统痕迹、关闭后台探测，并开启 VBS 电竞后门。</p>
+                            </div>
+                            <div class="action-list">
+                                <div class="action-row">
+                                    <div class="action-text">
+                                        <h4>Ghost Cleardown (幽灵日志抹除)</h4>
+                                        <p>强制遍历系统全域并擦除所有的 Windows 事件日志 (Event Logs)。抹除报错记录与追踪。</p>
+                                    </div>
+                                    <button id="btn-ghost-clean" class="action-btn danger sm">彻底抹除</button>
+                                </div>
+                                <div class="action-row">
+                                    <div class="action-text">
+                                        <h4>超级进程猎杀 (Super Kill)</h4>
+                                        <p>电脑卡死了？无须等待弹窗，瞬间扫描并无情处决所有处于「未响应 (Not Responding)」状态的假死程序。</p>
+                                    </div>
+                                    <button id="btn-super-kill" class="action-btn primary sm">一键猎杀僵尸进程</button>
+                                </div>
+                                <div class="action-row">
+                                    <div class="action-text">
+                                        <h4>局域网幽灵隐身 (Network Stealth Mode)</h4>
+                                        <p>拦截并关闭本地子网的 LLMNR 广播与 NetBIOS 名称解析，防止同网域的机器自动探测到你的电脑存在。</p>
+                                    </div>
+                                    <div style="display:flex;gap:8px">
+                                        <button id="btn-stealth-on" class="action-btn secondary sm">启用隐身</button>
+                                        <button id="btn-stealth-off" class="action-btn outline sm">解除隐身</button>
+                                    </div>
+                                </div>
+                                <div class="action-row">
+                                    <div class="action-text">
+                                        <h4>彻底粉碎 Windows 搜索 (WSearch)</h4>
+                                        <p>你习惯用 Everything 工具？禁用这个永远在后台疯狂扫盘、构建索引的微软原生磁盘搜索引擎服务。</p>
+                                    </div>
+                                    <div style="display:flex;gap:8px">
+                                        <button id="btn-wsearch-off" class="action-btn secondary sm">关闭 WSearch</button>
+                                        <button id="btn-wsearch-on" class="action-btn outline sm">恢复</button>
+                                    </div>
+                                </div>
+                                <div class="action-row">
+                                    <div class="action-text">
+                                        <h4>VBS/HVCI 隔离解封 (FPS 提速后门)</h4>
+                                        <p>强改底层机制，绕过基于虚拟化的安全功能 (VBS)，释放被截获的 5%~10% CPU 算力，纯粹为提升游戏原生帧率。</p>
+                                    </div>
+                                    <div style="display:flex;gap:8px">
+                                        <button id="btn-hvci-off" class="action-btn secondary sm">解除游戏封印</button>
+                                        <button id="btn-hvci-on" class="action-btn outline sm">恢复隔离安全</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+        </main>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">
+        <div class="toast-icon-wrap">
+            <svg id="toast-icon-ok" viewBox="0 0 24 24" fill="none" width="16" height="16">
+                <path d="M20 6L9 17l-5-5" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            <svg id="toast-icon-err" viewBox="0 0 24 24" fill="none" width="16" height="16" style="display:none">
+                <path d="M18 6L6 18M6 6l12 12" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+        </div>
+        <div class="toast-content">
+            <h4 id="toast-title">成功</h4>
+            <p id="toast-msg">操作已完成。</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
